@@ -32,6 +32,13 @@ documents this suggested workflow.
   output from `gh-pr-query --todo` will give a link to the full comment,
   so you can see the full details by clicking that link.)
 
-- If a request is optional, 
+- If a request is optional (e.g., a nit-pick), you can denote it by
+  starting your text with `[optional]`, `(optional)` or `optional:`
+  (case-insensitive). When running `gh-pr-query --todo`, optional todos
+  will be listed after all non-optional todos. Examples:
+  
+  - `- [ ] [optional] If it's not too hard, please do X`
+  - `- [ ] (OPTIONAL) It would be helpful if you could do Y`
+  - `- [ ] Optional: If possible, please do Z`
 
 ### 
