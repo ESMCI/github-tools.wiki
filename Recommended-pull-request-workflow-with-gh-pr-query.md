@@ -1,10 +1,10 @@
 ## Introduction
 
 The `--todo` option in the `gh-pr-query` tool supports a particular
-workflow for Pull Request reviewers and authors. This wiki page
+workflow for pull request reviewers and authors. This wiki page
 documents this suggested workflow.
 
-## Workflow for Pull Request reviewers
+## Workflow for pull request reviewers
 
 ### Reviewing on GitHub
 
@@ -43,7 +43,7 @@ documents this suggested workflow.
 
 ### Reviewing outstanding todo items
 
-- To review all outstanding todo items in a Pull Request, run
+- To review all outstanding todo items in a pull request, run
   `gh-pr-query` with the `-t` or `--todo` option. This will output a
   list of all unchecked todo items, sorted by date. This list will also
   show the author of each todo item and will provide links back to the
@@ -66,16 +66,16 @@ documents this suggested workflow.
     off their own items.
 
 - If `gh-pr-query --todo` has no output, or only outputs optional todos,
-  that is an indication that the Pull Request is ready to be merged.
+  that is an indication that the pull request is ready to be merged.
   
 - If you would like to provide a list of still-outstanding todo items to
-  the Pull Request author without requiring them to install this tool,
+  the pull request author without requiring them to install this tool,
   you can copy the output from `gh-pr-query --todo` and paste it into a
-  comment in the relevant Pull Request. The formatting of the output of
+  comment in the relevant pull request. The formatting of the output of
   this tool is designed so that this will *not* create duplicate todo
   items.
 
-## Workflow for Pull Request authors
+## Workflow for pull request authors
 
 - You can view a list of requests using `gh-pr-query --todo`. Each
   request will contain a link to the original comment, so you can see
@@ -84,9 +84,9 @@ documents this suggested workflow.
 - Once you feel you have satisfied a given request, you can leave a
   comment on GitHub noting that you have done so, if you don't think it
   will be obvious to the reviewer. **In general, the reviewer who made a
-  comment should be the one to check off the relevant checkbox; the Pull
-  Request author should NOT check off checkboxes themselves.**
+  comment should be the one to check off the relevant checkbox; the pull
+  request author should NOT check off checkboxes themselves.**
   
 - If you want to keep track of todos that you have come up with
-  yourself, you can use the same workflow as a Pull Request reviewer, as
+  yourself, you can use the same workflow as a pull request reviewer, as
   described above.
