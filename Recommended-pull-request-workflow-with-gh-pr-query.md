@@ -9,10 +9,12 @@ documents this suggested workflow.
 ### Reviewing on GitHub
 
 - Whenever you request a change, do so by starting the request with a
-  Markdown checkbox. You can do this by typing `- [ ] ` at the start of
+  Markdown checkbox. You can do this by typing `- [ ]` at the start of
   the line, or by clicking on the task list icon in GitHub's editing
   toolbar. GitHub will render this as an unchecked checkbox, and
   `gh-pr-query --todo` will interpret it as an outstanding todo item.
+
+  - Example: `- [ ] Something I'd like you to do`
 
   - Note the Markdown formatting: in `- [ ]`, there must be a space
     after the dash, between the open and close brackets, and after the
@@ -30,6 +32,6 @@ documents this suggested workflow.
   output from `gh-pr-query --todo` will give a link to the full comment,
   so you can see the full details by clicking that link.)
 
-- OPTIONAL
+- If a request is optional, 
 
 ### 
