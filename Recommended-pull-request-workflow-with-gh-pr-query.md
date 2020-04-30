@@ -67,6 +67,13 @@ documents this suggested workflow.
 
 - If `gh-pr-query --todo` has no output, or only outputs optional todos,
   that is an indication that the Pull Request is ready to be merged.
+  
+- If you would like to provide a list of still-outstanding todo items to
+  the Pull Request author without requiring them to install this tool,
+  you can copy the output from `gh-pr-query --todo` and paste it into a
+  comment in the relevant Pull Request. The formatting of the output of
+  this tool is designed so that this will *not* create duplicate todo
+  items.
 
 ## Workflow for Pull Request authors
 
